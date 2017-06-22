@@ -38,7 +38,7 @@ class BotOS {
   **Get current armor percentage**
   - float getArmor() {}
 
- ** Get current temperature of the core**
+  **Get current temperature of the core**
   - float getCoreTemp() {}
 
   **Get max temperature of the core before exploding**
