@@ -17,42 +17,39 @@ class BotOS {
   protected BackPack backPack;
   protected Radar radar;  
 
-  / LifeCycle /
-
   **Gets called when match starts, only once. Can initialise variables**
-  void onBootstrap() {}
+  - void onBootstrap() {}
   
-  //Gets called on every computing cycle of the OS, roughly 60 times per second
-  void onCycle() {}
+  **Gets called on every computing cycle of the OS, roughly 60 times per second**
+  - void onCycle() {}
 
-  //When the frame collides against an obstacle, projectile, beam, other bot, etc.
-  void onCollision(object, metadata) {}
+  **When the frame collides against an obstacle, projectile, beam, other bot, etc.**
+  - void onCollision(object, metadata) {}
   
-  //When an object appears on the radar
-  void onRadar(object) {}
-  
-  //Get current coordinates
-  Vector2 getPosition() {}
+  **Get current coordinates**
+  - Vector2 getPosition() {}
 
-  //Get current rotation in degrees rad
-  float getRotation() {}
+  **Get current rotation in degrees rad**
+  - float getRotation() {}
+  **When an object appears on the radar**
+  - void onRadar(object) {}
 
-  //Get current armor percentage
-  float getArmor() {}
+  **Get current armor percentage**
+  - float getArmor() {}
 
-  //Get current temperature of the core
-  float getCoreTemp() {}
+ ** Get current temperature of the core**
+  - float getCoreTemp() {}
 
-  //Get max temperature of the core before exploding
-  float getCoreMaxTemp() {}
+  **Get max temperature of the core before exploding**
+  - float getCoreMaxTemp() {}
 
-  //Get cooldown rate
-  float getCooldown() {}
+  **Get cooldown rate**
+  - float getCooldown() {}
 
-  //Add Torque relative to frame to rotate
-  void addTorque(float) {}
+  **Add Torque relative to frame to rotate**
+  - void addTorque(float) {}
 
-  //Add Force relative to the frame to move
-  void addForce(Vector2) {}
+  **Add Force relative to the frame to move**
+  - void addForce(Vector2) {}
 
 }
