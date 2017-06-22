@@ -31,6 +31,7 @@ class BotOS {
 
   **Get current rotation in degrees rad**
   - float getRotation() {}
+
   **When an object appears on the radar**
   - void onRadar(object) {}
 
