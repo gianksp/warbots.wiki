@@ -7,15 +7,21 @@ To program the bot the player will have to use the generic frame API, all the fu
 --------
 The bot CPU is comprised of a single Javascript ES6 file containing a class that inherits BotOS class. In this class you will extend the basic functionalities of BotOS by overriding and improving the default features of the bot. A raw prototype of the BotOS class next in pseudo code would look like this
 
-class BotOS {
+**class BotOS** {
 
-  protected Frame frame;
-  protected Shoulder leftShoulder;
-  protected Shoulder rightShoulder;
-  protected Arm leftArm;
-  protected Arm rightArm;
-  protected BackPack backPack;
-  protected Radar radar;  
+  **protected Frame** frame;
+
+  **protected Shoulder** leftShoulder;
+
+  **protected Shoulder** rightShoulder;
+
+  **protected Arm** leftArm;
+
+  **protected Arm** rightArm;
+
+  **protected BackPack** backPack;
+
+  **protected Radar** radar;  
 
   **Gets called when match starts, only once. Can initialise variables**
   - void onBootstrap() {}
