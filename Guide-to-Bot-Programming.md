@@ -3,9 +3,9 @@ Bot Programming
 
 To program the bot the player will have to use the generic frame API, all the functions and listeners available as well as basic use is explained
 
-**1. CPU**
+**1. BotOS**
 --------
-The bot CPU is comprised of a single Javascript ES6 file containing a class that inherits BotOS class. In this class you will extend the basic functionalities of BotOS by overriding and improving the default features of the bot. A raw prototype of the BotOS class next in pseudo code would look like this
+The bot OS is comprised of a single TypeScript file containing a class that inherits BotOS class. In this class you will extend the basic functionalities of BotOS by overriding and improving the default features of the bot. A raw prototype of the BotOS class next in pseudo code would look like this
 
 **class BotOS** {
 
