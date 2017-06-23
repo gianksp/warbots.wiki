@@ -60,3 +60,32 @@ The bot CPU is comprised of a single Javascript ES6 file containing a class that
   - void addForce(Vector2) {}
 
 }
+
+**Interface** Equippable {
+  
+  **Eject current object at the current position of the bot**
+  - eject()
+
+}
+
+**Interface** Weapon {
+  
+  **Trigger Pull, Melee weapon wind... energy weapons can be overloaded first, when the preload value is reached will use**
+  - engage(preload)
+  
+  **For physical weapons, energy weapons have unlimited ammo and always return -1**
+  - getAmmo()
+ 
+  **Weight**
+  - getWeight()
+
+  **Get attack range of this weapon**
+  - getRange()
+
+  **Get base damage of this weapon per round**
+  - getDamage()
+  
+  **Heat that this weapon generates on use**
+  - getHeat()
+
+}
