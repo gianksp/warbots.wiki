@@ -12,3 +12,4 @@ Game relies on 2D physics so actions that happen in game like shooting, collisio
 
 - **Mass**
 - **Force**
+- **Friction**
