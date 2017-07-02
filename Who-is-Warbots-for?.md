@@ -20,7 +20,7 @@ He is a 27 year old developer working for a startup company. He has 3 years expe
 ### Motivation
 Understand better coding practices and the use of tools for coding like git, continuous integration, unit testing, minification, debugging, transpilers, data structures
 
-###Properties
+### Properties
 * Social
 * Competitive
 * Easy to onboard
