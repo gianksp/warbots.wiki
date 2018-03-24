@@ -1,11 +1,9 @@
 Warbots
 =======
-![](https://warbots.io/images/sword.png)
 
-Warbots is a programming game where the player builds and programs the logic of a combat robot to battle in arenas and player vs environment challenges.
+Warbots is a programming game where the player builds and programs the logic of a combat robot to battle in arenas and player vs environment challenges simulations on the web.
 
-Battles or simulations take place in **stages** (arenas) that may have obstacles and one or many enemy bots.
+## Mechanics
 
-## Game Physics
-
-Game relies on 3D physics so mass and forces play a role in the simulations.
+- Gameplay is focused on developing and debugging the Robot Operating System and running that built artefact in different challenges with specific objectives.
+- The web simulator exposes a very simple API from which you are able to interact anywhere using any language of your choosing and including any type of logic or integrations in the process.
