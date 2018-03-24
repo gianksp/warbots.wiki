@@ -1,4 +1,4 @@
-API
+OVERVIEW
 ===============
 
 Warbots simulator integrates via websocket through AWS IoT SDK. The simulator additionally generates a dynamic link id that will serve to control that session. Creating an [AWSIoTMQTTClient](https://github.com/aws/aws-iot-device-sdk-python) and subscribing it to ***{link_id}-downstream*** topic will allow you to receive incoming messages (Events) from the web simulator session. You send messages (Actions) from your code to the web simulator by publishing messages (Actions) to ***{link_id}-upstream*** topic.
