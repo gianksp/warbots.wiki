@@ -1,13 +1,13 @@
 API
 ===============
 
-Warbots simulator exposes a websocket API. The simulator additionally exposes a dynamically generated link id that will serve to control that session.
-
-# Events
+Warbots simulator integrates via websocket through AWS IoT SDK. The simulator additionally generates a dynamic link id that will serve to control that session. Creating an [AWSIoTMQTTClient](https://github.com/aws/aws-iot-device-sdk-python) and subscribing it to ***{link_id}-downstream*** topic will allow you to receive incoming messages (Events) from the web simulator session. You send messages (Actions) from your code to the web simulator by publishing messages (Actions) to ***{link_id}-upstream*** topic.
 
 # Actions
 
-## Shoot
+These are all the supported commands that can be sent to the web simulator. These "upstream" messages are sent to ***{link_id}-upstream***
+
+## Fire
 
 Toggle type command, default set to false.
 
@@ -16,7 +16,7 @@ Toggle type command, default set to false.
    "fire": boolean
 }
 ```
-## Translate
+## AddForce
 
 Apply the force instantly with a single function call. Depends on the mass of robot so more force must be applied to push or twist higher-mass objects the same amount as lower-mass objects. the unit of the force parameter is applied to the robot as mass*distance/time^2.
 
@@ -29,7 +29,7 @@ Apply the force instantly with a single function call. Depends on the mass of ro
     }
 }
 ```
-## Rotate
+## AddTorque
 
 Apply the force instantly with a single function call. Depends on the mass of robot so more force must be applied to push or twist higher-mass objects the same amount as lower-mass objects. the unit of the force parameter is applied to the robot as mass*distance/time^2.
 
@@ -42,3 +42,29 @@ Apply the force instantly with a single function call. Depends on the mass of ro
     }
 }
 ```
+
+# Events
+
+These are all the supported events that can be received from the web simulator. These "downstream" messages are received from ***{link_id}-downstream***
+
+## Match Events
+
+### OnGameStart
+
+### OnGameOver
+
+## Targeting Events
+
+### OnRadar
+
+### OnHit
+
+### OnKill
+
+## Bot Events
+
+### OnCollision
+
+### OnPositionChange
+
+### OnRotationChange
