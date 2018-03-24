@@ -17,6 +17,9 @@ Toggle type command, default set to false.
 }
 ```
 ## Translate
+
+Apply the force instantly with a single function call. Depends on the mass of robot so more force must be applied to push or twist higher-mass objects the same amount as lower-mass objects. the unit of the force parameter is applied to the robot as mass*distance/time^2.
+
 ```json 
 { 
    "force": {
@@ -27,6 +30,9 @@ Toggle type command, default set to false.
 }
 ```
 ## Rotate
+
+Apply the force instantly with a single function call. Depends on the mass of robot so more force must be applied to push or twist higher-mass objects the same amount as lower-mass objects. the unit of the force parameter is applied to the robot as mass*distance/time^2.
+
 ```json 
 { 
    "torque": {
