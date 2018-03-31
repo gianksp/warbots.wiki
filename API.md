@@ -47,24 +47,30 @@ Apply the force instantly with a single function call. Depends on the mass of ro
 
 These are all the supported events that can be received from the web simulator. These "downstream" messages are received from ***{link_id}-downstream***
 
-## Match Events
-
-### OnGameStart
-
-### OnGameOver
-
-## Targeting Events
-
-### OnRadar
-
-### OnHit
-
-### OnKill
-
-## Bot Events
-
-### OnCollision
-
-### OnPositionChange
-
-### OnRotationChange
+```json 
+{ 
+   "eventType":"status",
+   "position": {
+       "x": float,
+       "y": float,
+       "z": float
+    },
+   "rotation": {
+       "x": float,
+       "y": float,
+       "z": float
+    },
+   "velocity": {
+       "x": float,
+       "y": float,
+       "z": float
+    },
+   "angularVelocity": {
+       "x": float,
+       "y": float,
+       "z": float
+    }
+   "hp":float,
+   "heat":float
+}
+```
