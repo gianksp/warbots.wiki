@@ -65,14 +65,16 @@ Received every 0.5 seconds, information about the player's bot.
 
 ```json 
 { 
-   "eventType":"status",
-   "position": Vector,
-   "rotation": Vector,
-   "velocity": Vector,
-   "angularVelocity": Vector,
-   "hp":float,
-   "heat":float,
-   "id": int
+   "eventType":"STATUS",
+   "item": {
+       "id":int,
+       "position": Vector,
+       "rotation": Vector,
+       "velocity": Vector,
+       "angularVelocity": Vector,
+       "hp":float,
+       "heat":float
+    }
 }
 ```
 
@@ -82,8 +84,8 @@ Received every 0.5 seconds, information about the player's radar sensor field of
 
 ```json 
 { 
-   "eventType":"scan",
-   "scanned": [{
+   "eventType":"SCAN",
+   "items": [{
        "id":int,
        "position": Vector,
        "rotation": Vector,
