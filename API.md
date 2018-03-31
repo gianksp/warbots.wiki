@@ -47,30 +47,50 @@ Apply the force instantly with a single function call. Depends on the mass of ro
 
 These are all the supported events that can be received from the web simulator. These "downstream" messages are received from ***{link_id}-downstream***
 
+## Vector
+
+Is a 3D Vectorial datatype that represents a position, rotation or velocity in space.
+
+```json 
+Vector:
+    x: float,
+    y: float,
+    z: float
+```
+
+
+## Status Event
+
+Received every 0.5 seconds, information about the player's bot.
+
 ```json 
 { 
    "eventType":"status",
-   "position": {
-       "x": float,
-       "y": float,
-       "z": float
-    },
-   "rotation": {
-       "x": float,
-       "y": float,
-       "z": float
-    },
-   "velocity": {
-       "x": float,
-       "y": float,
-       "z": float
-    },
-   "angularVelocity": {
-       "x": float,
-       "y": float,
-       "z": float
-    }
+   "position": Vector,
+   "rotation": Vector,
+   "velocity": Vector,
+   "angularVelocity": Vector,
    "hp":float,
-   "heat":float
+   "heat":float,
+   "id": int
+}
+```
+
+## Radar Scan Event
+
+Received every 0.5 seconds, information about the player's radar sensor field of vision.
+
+```json 
+{ 
+   "eventType":"scan",
+   "scanned": [{
+       "id":int,
+       "position": Vector,
+       "rotation": Vector,
+       "velocity": Vector,
+       "angularVelocity": Vector,
+       "hp":float,
+       "heat":float
+    }]
 }
 ```
