@@ -22,11 +22,11 @@ These are all the supported commands that can be sent to the web simulator. Thes
 
 ## Fire
 
-Toggle type command, default set to false. When true, will continuously fire until issued the command to false. Take into consideration that firing also overheats the bot so be careful to control your shooting as accurately as possible.
+Fire command as rounds per second shot, default set to 0. When greater than 0, will continuously fire at the specified rate until set to 0 again. Take into consideration that firing also overheats the bot (1% per bullet) so be careful to control your shooting as accurately as possible.
 
 ```json 
 { 
-   "fire": boolean
+   "fire": int
 }
 ```
 ## AddForce
