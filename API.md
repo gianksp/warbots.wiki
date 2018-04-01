@@ -52,7 +52,7 @@ Apply the force instantly with a single function call. Depends on the mass of ro
 
 These are all the supported events that can be received from the web simulator. These "downstream" messages are received from ***{link_id}-downstream*** AWS IoT topic
 
-## Status Event
+## Bot Update Event
 
 Received every 0.5 seconds, information about the player's bot.
 
